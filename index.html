@@ -1,0 +1,60 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+<meta charset="utf-8">  
+<title>Emberfall</title>  
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover">  
+<meta name="apple-mobile-web-app-capable" content="yes">  
+<meta name="mobile-web-app-capable" content="yes">  
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">  
+<meta name="theme-color" content="#0b0818">  
+<link rel="stylesheet" href="style.css">
+  
+</head>  
+<body>  
+<canvas id="screen"></canvas>  
+<div id="toast"></div>  
+<div id="banner"><b></b><small></small></div>  
+  
+<div id="touch">  
+ <div id="dpad"><i class="up"></i><i class="dn"></i><i class="lf"></i><i class="rt"></i><i class="hub"></i></div>  
+ <div class="abtn" id="btnB">B<small>slash</small></div>  
+ <div class="abtn" id="btnA">A<small>jump</small></div>  
+ <div class="abtn" id="btnC">C<small>dash</small></div>
+</div>
+<div class="topbar-btn" id="scalebtn" title="Toggle Full-Bleed / Aspect-Fit (S)">&#x2922;</div>  
+<div class="topbar-btn" id="fsbtn" title="Toggle Fullscreen (F)">&#x26F6;</div>  
+<div class="topbar-btn" id="mutebtn" title="Toggle Sound (U)">&#9834;</div>  
+<div class="topbar-btn" id="resbtn" title="Cycle Resolution (R)">384p</div>  
+<div class="topbar-btn" id="mapbtn" title="World Map (M)">&#128506;</div>  
+<div class="topbar-btn" id="pausebtn" title="Pause (P)"><b></b><b></b></div>  
+  
+<div id="map-overlay">  
+ <p id="map-title">Realm Map & Travel</p>  
+ <canvas id="map-canvas"></canvas>  
+ <p id="map-hint">Click a lit brazier realm to <b>Fast Travel</b>, or press <b>M / Esc</b> to close</p>  
+</div>  
+<div id="safe"></div>  
+  
+<div id="menu">  
+ <canvas id="logo"></canvas>  
+ <p class="tag" id="mtag">Phase 2: four realms, one flame</p>  
+ <p class="how" id="mhow"></p>  
+ <div class="menu-btns" id="mbtns">  
+ <button class="mbtn primary" id="btn-start" type="button">  
+ <span class="mbtn-icon">&#9658;</span>  
+ <span class="mbtn-text" id="mstart-text">Start Game</span>  
+ </button>  
+ <button class="mbtn secondary" id="btn-new" type="button">  
+ <span class="mbtn-icon">&#8635;</span>  
+ <span class="mbtn-text" id="mnew-text">New Game</span>  
+ </button>  
+ </div>  
+ <p class="hint" id="mhint">Press <b>Space</b> or <b>Enter</b> to begin</p>  
+ <p class="rot">Landscape gives you the widest view.</p>  
+</div>  
+  
+<script src="game.js"></script>
+  
+</body>  
+</html>  
